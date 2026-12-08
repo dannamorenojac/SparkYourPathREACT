@@ -1,9 +1,12 @@
+import Hero from "./components/Hero"
 import Footer from "./components/Navbar"
+
 
 const App = () => {
   return (
     <>
       <Navbar/>
+      <Hero/>
     </>
   )
 }
