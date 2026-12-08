@@ -1,5 +1,6 @@
 import Hero from "./components/Hero"
 import Footer from "./components/Navbar"
+import About from "./components/About"
 
 
 const App = () => {
@@ -7,6 +8,7 @@ const App = () => {
     <>
       <Navbar/>
       <Hero/>
+      <About/>
     </>
   )
 }
