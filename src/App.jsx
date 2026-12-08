@@ -1,7 +1,7 @@
 import Hero from "./components/Hero"
-import Footer from "./components/Navbar"
+import Navbar from "./components/Navbar"
 import About from "./components/About"
-
+import Footer from "./components/Footer"
 
 const App = () => {
   return (
@@ -9,6 +9,7 @@ const App = () => {
       <Navbar/>
       <Hero/>
       <About/>
+      <Footer/>
     </>
   )
 }
